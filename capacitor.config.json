@@ -1,0 +1,8 @@
+{
+  "appId": "com.nightvault.media",
+  "appName": "NightVault",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
